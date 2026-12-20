@@ -37,24 +37,15 @@ const faculty = [
 const team = [
   {
     name: "Yash Sharma",
-    role: "Chair Person",
+    role: "Mentor",
     bio: "Leading IEEE CIS CUSB with vision, vibes, and next-gen innovation—turning ideas into impact.",
     image: "/yash.jpeg",
     linkedin: "https://www.linkedin.com/in/sharmayash2805/",
     email: "yashrgp@gmail.com"
   },
   {
-    name: "Nirav Seth",
-    role: "Vice Chair Person",
-    bio: "Supporting the vision with strong execution while fostering collaboration and growth.",
-    image: "/nirav seth .jpeg",
-    linkedin: "https://www.linkedin.com/in/nirav-seth-59812a303/",
-    email: "sethnirav22@gmail.com",
-    imagePosition: "center"
-  },
-  {
     name: "Laxmi Abhinaya Chunchu",
-    role: "Secretary (General)",
+    role: "Chair Person",
     bio: "Ensuring smooth coordination, clear communication, and efficient execution across all responsibilities.",
     image: "/Chunchun Luxmi Abhinaya.jpeg",
     linkedin: "https://www.linkedin.com/in/laxmi-abhinaya-ch-7b1773302",
@@ -63,24 +54,17 @@ const team = [
   },
   {
     name: "Bhavya",
-    role: "Joint Secretary",
+    role: "Vice Chair Person",
     bio: "Focused on teamwork, organization, and timely execution of responsibilities.",
     image: "/bhavya.jpeg",
     linkedin: "http://linkedin.com/in/bhavya-bhugra-a84177386",
     email: "bhavyabhugra28@gmail.com",
     imagePosition: "center"
   },
-  {
-    name: "Angadveer Singh Deol",
-    role: "Digital Lead",
-    bio: "Blending vision, discipline, and creativity to create work that actually matters.",
-    image: "/angad.jpeg",
-    linkedin: "https://www.linkedin.com/in/angadveer-singh-deol-9b8b172b2/",
-    email: "angaddeol11@gmail.com"
-  },
+
   {
     name: "Anurag Kumar Shaw",
-    role: "Treasurer",
+    role: "Secretary (General)",
     bio: "Dedicated to managing finances with precision, ensuring transparency, and fostering financial growth.",
     image: "/Anurah Shaw.jpeg",
     linkedin: "https://www.linkedin.com/in/anurag-shaw-420909382",
@@ -89,7 +73,7 @@ const team = [
   },
   {
     name: "Shivansh Pandey",
-    role: "Head of Media",
+    role: "Secretary (operations)",
     bio: "Overseeing media operations while shaping a strong and consistent visual identity.",
     image: "/shivansh2.jpeg",
     linkedin: "https://www.linkedin.com/in/shivansh-pandey-468244353",
@@ -97,27 +81,35 @@ const team = [
     imagePosition: "top"
   },
   {
-    name: "Diwanshu Goyal",
-    role: "Membership Executive",
+    name: "Paras Thakur",
+    role: "Joint - Secretary",
     bio: "Learning, supporting, and delivering with purpose.",
-    image: "/diwanshu.jpeg",
-    linkedin: "https://www.linkedin.com/in/diwanshu-goyal-73b54b328",
-    email: "diwanshu224@gmail.com",
+    image: "/paras.jpeg",
+    linkedin: "https://www.linkedin.com/in/paras--thakur/",
+    email: "sharas835@gmail.com",
     imagePosition: "0% center",
-    imageZoom: 2.0
+    imageZoom: 1.0
   },
   {
-    name: "Sneha Sinha",
-    role: "Event Coordinator",
-    bio: "Skilled in planning, coordinating, and executing events with precision and attention to detail.",
-    image: "/Sneha Sinha.jpeg",
-    linkedin: "https://www.linkedin.com/in/sneha-sinha-8a9b51381/",
-    email: "s.sinha0531@gmail.com",
+    name: "Angadveer Singh Deol",
+    role: "Web Master",
+    bio: "Blending vision, discipline, and creativity to create work that actually matters.",
+    image: "/angad-main.jpeg",
+    linkedin: "https://www.linkedin.com/in/angadveer-singh-deol-9b8b172b2/",
+    email: "angaddeol11@gmail.com"
+  },
+  {
+    name: "Yash Baranwal",
+    role: "Tech Lead",
+    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    image: "/yashb.jpeg",
+    linkedin: "https://www.linkedin.com/in/yash-baranwal-b5a149377/",
+    email: "yashbaranwal377@gmail.com",
     imagePosition: "center"
   },
   {
     name: "Tanishka",
-    role: "PR Lead",
+    role: "Treasurer",
     bio: "Fostering meaningful connections and promoting initiatives that strengthen the chapter's reach and impact.",
     image: "/tanishka.jpeg",
     linkedin: "https://www.linkedin.com/in/tanishka-chahal-bba561375/",
@@ -125,12 +117,57 @@ const team = [
     imagePosition: "center"
   },
   {
-    name: "Krish",
-    role: "Tech Lead",
+    name: "Vidushi Mehrotra",
+    role: "Event Coordinator",
+    bio: "Skilled in planning, coordinating, and executing events with precision and attention to detail.",
+    image: "/vidhushi.jpeg",
+    linkedin: "https://www.linkedin.com/in/vidushi-mehrotra-2b026b274?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    email: "vidushim20092007@gmail.com",
+    imagePosition: "center"
+  },
+  {
+    name: "Lakshitka kahrana",
+    role: "Head of media",
+    bio: "Skilled in planning, coordinating, and executing events with precision and attention to detail.",
+    image: "/Lakshika.jpeg",
+    linkedin: "https://www.linkedin.com/in/lakshika-kahrana-9ab6bb457?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    email: "lakshikakahrana@gmail.com",
+    imagePosition: "center"
+  },
+  {
+    name: "Raghav Raj",
+    role: "Content & editorial lead",
     bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
-    image: "/krish-converted.jpg",
-    linkedin: "https://www.linkedin.com/in/krishmunjal/",
-    email: "krishmunjal126@gmail.com",
+    image: "/blank.png", // Raghav image
+    linkedin: "https://www.linkedin.com/", // to be filled
+    email: "26bcs10777@cuchd.in",
+    imagePosition: "center"
+  },
+  {
+    name: "Kartik yadav",
+    role: "Membership Executive",
+    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    image: "/Kartik.jpeg",
+    linkedin: "https://www.linkedin.com/in/kartik-020a70376?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    email: "kartikrao0326@gmail.com",
+    imagePosition: "center"
+  },
+  {
+    name: "Lakshay Singh Shekhawat",
+    role: "Graphic Designer",
+    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    image: "/blank.png", // Lakshay image
+    linkedin: "https://www.linkedin.com/in/lakshay-singh02/",
+    email: "lakshaysinghshekhawat1234@gmail.com",
+    imagePosition: "center"
+  },
+  {
+    name: "Animesh singh visen",
+    role: "Project Lead",
+    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    image: "/Animesh.jpeg",
+    linkedin: "https://www.linkedin.com/in/asv1207/",
+    email: "visen010@gmail.com",
     imagePosition: "center"
   }
 ];
@@ -159,10 +196,10 @@ const PersonCard = ({ person, className = "" }: { person: any; className?: strin
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
           <div className="flex gap-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
             {person.linkedin && (
-              <a 
-                href={person.linkedin} 
-                target="_blank" 
-                rel="noopener noreferrer" 
+              <a
+                href={person.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md border border-white/40 flex items-center justify-center text-white hover:bg-primary hover:scale-110 transition-all shadow-md"
                 aria-label={`${person.name} LinkedIn`}
               >
@@ -170,8 +207,8 @@ const PersonCard = ({ person, className = "" }: { person: any; className?: strin
               </a>
             )}
             {person.email && (
-              <a 
-                href={`mailto:${person.email}`} 
+              <a
+                href={`mailto:${person.email}`}
                 className="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md border border-white/40 flex items-center justify-center text-white hover:bg-primary hover:scale-110 transition-all shadow-md"
                 aria-label={`Email ${person.name}`}
               >
