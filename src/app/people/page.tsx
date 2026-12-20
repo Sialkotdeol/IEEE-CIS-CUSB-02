@@ -16,22 +16,22 @@ if (typeof window !== "undefined") {
 }
 
 const faculty = [
-  {
-    name: "Dr. Sugandha Sharma",
-    role: "Branch Counsellor",
-    bio: "Providing guidance, mentorship, and strategic direction to support student growth and excellence.",
-    image: "/sugandha.jpg",
-    linkedin: "https://www.linkedin.com/in/dr-sugandha-sharma-8a4090b7/",
-    email: "sugandha.cse@cumail.in"
-  },
-  {
+ {
     name: "Dr. Rakesh Kumar",
-    role: "Chapter Advisor",
+    role: "Branch Counsellor",
     bio: "Mentoring leadership while ensuring alignment with academic and professional standards.",
     image: "/rakesh.jpeg",
     linkedin: "https://www.linkedin.com/in/dr-rakesh-kumar-01534834/",
     email: "rakesh.e8623@cumail.in"
-  }
+  },
+  {
+    name: "Dr. Richa Sharma",
+    role: "Faculty Advisor",
+    bio: "Providing guidance, mentorship, and strategic direction to support student growth and excellence.",
+    image: "/Richa mam.jpeg",
+    linkedin: "https://in.linkedin.com/in/dr-richa-sharma-0779146b?utm_source=chatgpt.com",
+    email: "richa.e5774@cumail.in"
+  },
 ];
 
 const team = [
