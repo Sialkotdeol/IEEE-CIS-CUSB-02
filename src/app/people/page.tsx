@@ -144,7 +144,7 @@ const team = [
     imagePosition: "center"
   },
   {
-    name: "Kartik yadav",
+    name: "Kartik",
     role: "Membership Executive",
     bio: "Expanding the IEEE CIS community by welcoming new members, driving engagement, and supporting chapter growth.",
     image: "/Kartik.jpeg",
