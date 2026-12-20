@@ -126,7 +126,7 @@ const team = [
     imagePosition: "center"
   },
   {
-    name: "Lakshitka kahrana",
+    name: "Lakshika kahrana",
     role: "Head of media",
     bio: "Overseeing media operations and storytelling while shaping a strong and consistent visual identity.",
     image: "/Lakshika.jpeg",
