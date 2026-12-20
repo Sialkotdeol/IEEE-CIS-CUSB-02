@@ -38,7 +38,7 @@ const team = [
   {
     name: "Yash Sharma",
     role: "Mentor",
-    bio: "Leading IEEE CIS CUSB with vision, vibes, and next-gen innovation—turning ideas into impact.",
+    bio: "Guiding the chapter's leadership with experience, strategic insight, and mentorship to turn ideas into lasting impact.",
     image: "/yash.jpeg",
     linkedin: "https://www.linkedin.com/in/sharmayash2805/",
     email: "yashrgp@gmail.com"
@@ -46,7 +46,7 @@ const team = [
   {
     name: "Laxmi Abhinaya Chunchu",
     role: "Chair Person",
-    bio: "Ensuring smooth coordination, clear communication, and efficient execution across all responsibilities.",
+    bio: "Leading IEEE CIS CUSB with vision, collaboration, and next-gen innovation—turning ideas into impact.",
     image: "/Chunchun Luxmi Abhinaya.jpeg",
     linkedin: "https://www.linkedin.com/in/laxmi-abhinaya-ch-7b1773302",
     email: "abhinayach643@gmail.com",
@@ -55,7 +55,7 @@ const team = [
   {
     name: "Bhavya",
     role: "Vice Chair Person",
-    bio: "Focused on teamwork, organization, and timely execution of responsibilities.",
+    bio: "Supporting the chapter's vision with strong execution while fostering cross-team collaboration and growth.",
     image: "/bhavya.jpeg",
     linkedin: "http://linkedin.com/in/bhavya-bhugra-a84177386",
     email: "bhavyabhugra28@gmail.com",
@@ -65,7 +65,7 @@ const team = [
   {
     name: "Anurag Kumar Shaw",
     role: "Secretary (General)",
-    bio: "Dedicated to managing finances with precision, ensuring transparency, and fostering financial growth.",
+    bio: "Ensuring smooth coordination, clear communication, and efficient execution across all chapter responsibilities.",
     image: "/Anurah Shaw.jpeg",
     linkedin: "https://www.linkedin.com/in/anurag-shaw-420909382",
     email: "anuragshaw0057@gmail.com",
@@ -74,7 +74,7 @@ const team = [
   {
     name: "Shivansh Pandey",
     role: "Secretary (operations)",
-    bio: "Overseeing media operations while shaping a strong and consistent visual identity.",
+    bio: "Streamlining day-to-day chapter operations, logistics, and workflows to keep every initiative running seamlessly.",
     image: "/shivansh2.jpeg",
     linkedin: "https://www.linkedin.com/in/shivansh-pandey-468244353",
     email: "shivansh682.pandey@gmail.com",
@@ -83,7 +83,7 @@ const team = [
   {
     name: "Paras Thakur",
     role: "Joint - Secretary",
-    bio: "Learning, supporting, and delivering with purpose.",
+    bio: "Focused on teamwork, organization, and timely execution in support of all secretarial responsibilities.",
     image: "/paras.jpeg",
     linkedin: "https://www.linkedin.com/in/paras--thakur/",
     email: "sharas835@gmail.com",
@@ -93,7 +93,7 @@ const team = [
   {
     name: "Angadveer Singh Deol",
     role: "Web Master",
-    bio: "Blending vision, discipline, and creativity to create work that actually matters.",
+    bio: "Designing, building, and maintaining the chapter's web presence with clean engineering and creative precision.",
     image: "/angad-main.jpeg",
     linkedin: "https://www.linkedin.com/in/angadveer-singh-deol-9b8b172b2/",
     email: "angaddeol11@gmail.com"
@@ -110,7 +110,7 @@ const team = [
   {
     name: "Tanishka",
     role: "Treasurer",
-    bio: "Fostering meaningful connections and promoting initiatives that strengthen the chapter's reach and impact.",
+    bio: "Dedicated to managing finances with precision, ensuring transparency, and fostering sustainable chapter growth.",
     image: "/tanishka.jpeg",
     linkedin: "https://www.linkedin.com/in/tanishka-chahal-bba561375/",
     email: "tanishkachahal79@gmail.com",
@@ -128,7 +128,7 @@ const team = [
   {
     name: "Lakshitka kahrana",
     role: "Head of media",
-    bio: "Skilled in planning, coordinating, and executing events with precision and attention to detail.",
+    bio: "Overseeing media operations and storytelling while shaping a strong and consistent visual identity.",
     image: "/Lakshika.jpeg",
     linkedin: "https://www.linkedin.com/in/lakshika-kahrana-9ab6bb457?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     email: "lakshikakahrana@gmail.com",
@@ -137,7 +137,7 @@ const team = [
   {
     name: "Raghav Raj",
     role: "Content & editorial lead",
-    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    bio: "Crafting compelling narratives, articles, and editorial content that amplify the chapter's voice and initiatives.",
     image: "/blank.png", // Raghav image
     linkedin: "https://www.linkedin.com/", // to be filled
     email: "26bcs10777@cuchd.in",
@@ -146,7 +146,7 @@ const team = [
   {
     name: "Kartik yadav",
     role: "Membership Executive",
-    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    bio: "Expanding the IEEE CIS community by welcoming new members, driving engagement, and supporting chapter growth.",
     image: "/Kartik.jpeg",
     linkedin: "https://www.linkedin.com/in/kartik-020a70376?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     email: "kartikrao0326@gmail.com",
@@ -155,7 +155,7 @@ const team = [
   {
     name: "Lakshay Singh Shekhawat",
     role: "Graphic Designer",
-    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    bio: "Creating visually striking graphics, posters, and brand assets that bring the chapter's events and ideas to life.",
     image: "/blank.png", // Lakshay image
     linkedin: "https://www.linkedin.com/in/lakshay-singh02/",
     email: "lakshaysinghshekhawat1234@gmail.com",
@@ -164,7 +164,7 @@ const team = [
   {
     name: "Animesh singh visen",
     role: "Project Lead",
-    bio: "Driving technical excellence and innovation while building solutions that empower the chapter's growth.",
+    bio: "Guiding hands-on technical projects from ideation to delivery, turning innovative concepts into real-world builds.",
     image: "/Animesh.jpeg",
     linkedin: "https://www.linkedin.com/in/asv1207/",
     email: "visen010@gmail.com",
