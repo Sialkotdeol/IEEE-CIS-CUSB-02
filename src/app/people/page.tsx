@@ -156,7 +156,7 @@ const team = [
     name: "Lakshay Singh Shekhawat",
     role: "Graphic Designer",
     bio: "Creating visually striking graphics, posters, and brand assets that bring the chapter's events and ideas to life.",
-    image: "/blank.png", // Lakshay image
+    image: "/lakshay.jpg",
     linkedin: "https://www.linkedin.com/in/lakshay-singh02/",
     email: "lakshaysinghshekhawat1234@gmail.com",
     imagePosition: "center"
